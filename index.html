@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>هروب من الزومبي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<div id="stage"><div id="box">
+<canvas id="c" width="640" height="352"></canvas>
+<div id="hud">
+  <span id="sc">النقاط: 0</span>
+  <span id="lv"></span>
+  <span id="am">🔫 5</span>
+  <span id="co">🪙 0</span>
+  <span id="li">♥♥♥</span>
+</div>
+<div id="ov">
+  <h1 id="t">هروب من الزومبي</h1>
+  <p id="m">30 مرحلة، وكل واحدة أصعب من اللي قبلها! معك 5 طلقات فقط في كل مرحلة. اجري لحد العلم، اضرب بالمسدس 🔫 أو اقفز على راس الزومبي، وخد العملات!</p>
+  <button id="go">ابدأ</button>
+</div>
+<button id="mute" aria-label="كتم الصوت">🔊</button>
+</div></div>
+<div id="pad">
+<div class="grp"><div class="btn" id="left">◀</div><div class="btn" id="right">▶</div></div>
+<div class="btn" id="fire">🔫</div>
+<div class="grp"><div class="btn" id="down">▼</div><div class="btn" id="up">▲</div></div>
+</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
